@@ -1,0 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.cani_coder.twa",
+        "sha256_cert_fingerprints": ["7B:53:CA:6C:8B:56:13:B7:EB:BD:C3:5D:2D:F5:CC:17:87:A1:F6:0C:19:9B:DD:60:F7:03:B9:47:48:40:3B:88"]
+      }
+    }]
+    
